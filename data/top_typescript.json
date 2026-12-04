@@ -1,4 +1,5 @@
 [
+  "morluto/rea",
   "n8n-io/n8n",
   "microsoft/vscode",
   "f/prompts.chat",
@@ -6,17 +7,16 @@
   "immich-app/immich",
   "microsoft/TypeScript",
   "denoland/deno",
+  "ruvnet/RuView",
   "angular/angular",
   "ant-design/ant-design",
-  "ruvnet/RuView",
   "oven-sh/bun",
+  "heygen-com/hyperframes",
   "storybookjs/storybook",
   "mermaid-js/mermaid",
   "bytedance/deer-flow",
-  "nestjs/nest",
-  "enaqx/awesome-react",
-  "headroomlabs-ai/headroom",
   "ruvnet/ruflo",
-  "unionlabs/union",
-  "strapi/strapi"
+  "rohitg00/ai-engineering-from-scratch",
+  "headroomlabs-ai/headroom",
+  "nestjs/nest"
 ]

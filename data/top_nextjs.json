@@ -10,13 +10,13 @@
   "calcom/cal.diy",
   "payloadcms/payload",
   "AykutSarac/jsoncrack.com",
+  "gitroomhq/postiz-app",
   "trpc/trpc",
+  "JCodesMore/ai-website-cloner-template",
   "CopilotKit/CopilotKit",
   "Dokploy/dokploy",
+  "DayuanJiang/next-ai-draw-io",
   "LAION-AI/Open-Assistant",
-  "gitroomhq/postiz-app",
-  "JCodesMore/ai-website-cloner-template",
   "refinedev/refine",
-  "gethomepage/homepage",
-  "vercel/swr"
+  "gethomepage/homepage"
 ]
