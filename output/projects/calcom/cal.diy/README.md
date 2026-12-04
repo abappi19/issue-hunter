@@ -1,30 +1,27 @@
 # calcom/cal.diy
 
-Generated: 2026-10-07T09:56:27.683253+00:00
+Generated: 2026-12-04T12:56:47.955274+00:00
 
-- Unassigned: 19+
+- Unassigned: 16+
 - [View all unassigned issues](https://github.com/calcom/cal.diy/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee)
 
 Most recently opened:
 
 | Issue | Comments |
 |---|---|
-| [#30304 [App Store] Add DialogHub as a link-as-an-app (AI chat agent that books via Cal.com API v2)](https://github.com/calcom/cal.diy/issues/30304) | 0 |
-| [#30303 Show first or last available slot per availability interval](https://github.com/calcom/cal.diy/issues/30303) | 0 |
-| [#30302 Booking page crashes with "RangeError: Invalid time value" on invalid ?month= or ?date= query params](https://github.com/calcom/cal.diy/issues/30302) | 1 |
-| [#30300 Event type update toast shows the previous title instead of the saved one](https://github.com/calcom/cal.diy/issues/30300) | 0 |
-| [#30298 Feature request: Silent retention cleanup for historical bookings](https://github.com/calcom/cal.diy/issues/30298) | 0 |
-| [#30293 Booking email verification fails for plus aliases with impersonation protection enabled](https://github.com/calcom/cal.diy/issues/30293) | 1 |
-| [#30271 Date overrides split into duplicate days, and today's override disappears, when the server TZ is not UTC](https://github.com/calcom/cal.diy/issues/30271) | 1 |
-| [#30269 Allow Google Meet as location when the destination calendar is Outlook / Office 365](https://github.com/calcom/cal.diy/issues/30269) | 1 |
-| [#30266 Duration limits are checked in the server time zone at booking time](https://github.com/calcom/cal.diy/issues/30266) | 0 |
-| [#30264 Add-to-calendar links truncate event names containing & or #](https://github.com/calcom/cal.diy/issues/30264) | 3 |
-| [#30258 Feature Request: Add cancellation cutoff before an event](https://github.com/calcom/cal.diy/issues/30258) | 2 |
-| [#30256 timezones: picker lists Europe/Kiev instead of Europe/Kyiv](https://github.com/calcom/cal.diy/issues/30256) | 3 |
-| [#30255 companion: timezone picker has no search across 417 entries](https://github.com/calcom/cal.diy/issues/30255) | 4 |
-| [#30249 Align Column View with Monthly View for complete calendar weeks](https://github.com/calcom/cal.diy/issues/30249) | 5 |
-| [#30237 fix(lib): IP banlist bypass when reverse proxy sends comma-separated IPs in array header value](https://github.com/calcom/cal.diy/issues/30237) | 0 |
-| [#30236 Proposal: an optional feeless Nano (XNO) settle method for booking payment and no-show fees](https://github.com/calcom/cal.diy/issues/30236) | 0 |
-| [#30234 fix(security): redact standard OAuth access_token and refresh_token in redactSensitiveData](https://github.com/calcom/cal.diy/issues/30234) | 0 |
-| [#30227 Booking page timezone selector keeps default cursor instead of pointer](https://github.com/calcom/cal.diy/issues/30227) | 3 |
-| [#30226 RangeError: invalid_argument on the public booking page when the browser autofills the form](https://github.com/calcom/cal.diy/issues/30226) | 1 |
+| [#30667 "No availability" prompt only steps one month at a time when the first opening is 3+ months out](https://github.com/calcom/cal.diy/issues/30667) | 2 |
+| [#30664 Booking page duration picker can't be used with a keyboard, and its scroll arrows have no accessible name](https://github.com/calcom/cal.diy/issues/30664) | 1 |
+| [#30661 Private links with time-based expiration expire at midnight UTC instead of the end of the host's day](https://github.com/calcom/cal.diy/issues/30661) | 0 |
+| [#30659 og:image 404s on self-hosted: built via /_next/image but images.unoptimized disables that route](https://github.com/calcom/cal.diy/issues/30659) | 1 |
+| [#30648 Per-host duration for team event types](https://github.com/calcom/cal.diy/issues/30648) | 1 |
+| [#30644 Admin cannot delete account with a correct legacy password that fails the current password policy](https://github.com/calcom/cal.diy/issues/30644) | 1 |
+| [#30643 Existing pending bookings become unconfirmable after enabling Seats on an event type](https://github.com/calcom/cal.diy/issues/30643) | 3 |
+| [#30632 slugify keeps "*", "©", "®" and newer emoji in slugs](https://github.com/calcom/cal.diy/issues/30632) | 1 |
+| [#30625 Outbound webhook and ICS feed requests have no timeout](https://github.com/calcom/cal.diy/issues/30625) | 0 |
+| [#30593 ICS Feed app: show the saved feed URL (or allow editing it)](https://github.com/calcom/cal.diy/issues/30593) | 2 |
+| [#30592 Failed external calendar sync removes all of a team member's availability](https://github.com/calcom/cal.diy/issues/30592) | 1 |
+| [#30587 API v2: normalizeTimezone rewrites valid IANA names (Europe/Isle_of_Man becomes Europe/Isle_Of_Man)](https://github.com/calcom/cal.diy/issues/30587) | 2 |
+| [#30586 Google Calendar: busy times at the end of ranges longer than 90 days are never fetched](https://github.com/calcom/cal.diy/issues/30586) | 2 |
+| [#30576 clean script in package.json uses Unix-specific find and xargs, failing on Windows](https://github.com/calcom/cal.diy/issues/30576) | 3 |
+| [#30566 credential.key Spread Without Sanitization in tRPC Router](https://github.com/calcom/cal.diy/issues/30566) | 3 |
+| [#30553 Phone input defaults to Germany (+49) instead of Netherlands (+31) on Dutch booking page](https://github.com/calcom/cal.diy/issues/30553) | 2 |

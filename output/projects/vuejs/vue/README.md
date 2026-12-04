@@ -1,22 +1,23 @@
 # vuejs/vue
 
-Generated: 2026-10-07T09:56:27.683253+00:00
+Generated: 2026-12-04T12:56:47.955274+00:00
 
-- Unassigned: 30+
+- Unassigned: 31+
 - [View all unassigned issues](https://github.com/vuejs/vue/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee)
 
 Most recently opened:
 
 | Issue | Comments |
 |---|---|
+| [#13401 Outdated IE9 reference in v-model directive redirects to gambling content](https://github.com/vuejs/vue/issues/13401) | 0 |
+| [#13400 [Docs] Vietnamese locale i18n example — number/date formatting for VND and dd/MM/yyyy](https://github.com/vuejs/vue/issues/13400) | 0 |
+| [#13399 [Docs] Vietnamese locale i18n example — composable pattern for tonal language support](https://github.com/vuejs/vue/issues/13399) | 0 |
 | [#13392 Discussion: Improving SSR hydration performance for complex components](https://github.com/vuejs/vue/issues/13392) | 0 |
 | [#13363 Implement build-time component dependency analysis with automatic optimization recommendations](https://github.com/vuejs/vue/issues/13363) | 9 |
 | [#13362 Add internationalization (i18n) primitives with pluralization and date/currency formatting](https://github.com/vuejs/vue/issues/13362) | 1 |
 | [#13361 Implement component composition analysis tool for detecting reusability patterns and anti-patterns](https://github.com/vuejs/vue/issues/13361) | 1 |
 | [#13360 Add state management persistence layer with automatic hydration and versioning](https://github.com/vuejs/vue/issues/13360) | 1 |
 | [#13359 Implement reactive form validation system with automatic field-level error handling](https://github.com/vuejs/vue/issues/13359) | 1 |
-| [#13309 [Medium] Race Condition in vue](https://github.com/vuejs/vue/issues/13309) | 2 |
-| [#13308 [High] Memory Leak in vue](https://github.com/vuejs/vue/issues/13308) | 1 |
 | [#13305 Developer Tools Integration: JSON Formatter for Vue.js Developers](https://github.com/vuejs/vue/issues/13305) | 1 |
 | [#13287 improve the warning in `inject`](https://github.com/vuejs/vue/issues/13287) | 1 |
 | [#13242 Custom equality for watch](https://github.com/vuejs/vue/issues/13242) | 9 |

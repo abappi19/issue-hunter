@@ -1,27 +1,26 @@
 # software-mansion/react-native-screens
 
-Generated: 2026-10-07T09:56:27.683253+00:00
+Generated: 2026-12-04T12:56:47.955274+00:00
 
-- Unassigned: 16+
+- Unassigned: 15+
 - [View all unassigned issues](https://github.com/software-mansion/react-native-screens/issues?q=is%3Aissue%20is%3Aopen%20no%3Aassignee)
 
 Most recently opened:
 
 | Issue | Comments |
 |---|---|
-| [#4811 [iOS][Fabric] NSGenericException 'Collection was mutated while being enumerated' in RNSScreenStackHeaderConfig updateHeaderStateInShadowTreeInContextOfNavigationBar](https://github.com/software-mansion/react-native-screens/issues/4811) | 2 |
-| [#4777 [Android][Fabric] Screen adopt() calls setSize on every clone, forcing a full layout pass on every commit (e.g. every scroll frame)](https://github.com/software-mansion/react-native-screens/issues/4777) | 1 |
-| [#4769 [iOS] formSheet with a native header: ScrollView sized to the full sheet height, last rows can't be scrolled into view](https://github.com/software-mansion/react-native-screens/issues/4769) | 0 |
-| [#4767 [iOS 27] Large title jumps sideways when a stacked search bar becomes active](https://github.com/software-mansion/react-native-screens/issues/4767) | 0 |
-| [#4762 [iOS][RTL] Fast swipe-back with slide_from_right briefly flashes the outgoing screen before the pop transition completes](https://github.com/software-mansion/react-native-screens/issues/4762) | 1 |
-| [#4748 [iOS 26][Tabs] `tabBarItemTestID` never reaches the tab bar buttons when `Tabs.Host` mounts after the first render](https://github.com/software-mansion/react-native-screens/issues/4748) | 1 |
-| [#4740 [Android] formSheet loses its content during the dismiss animation](https://github.com/software-mansion/react-native-screens/issues/4740) | 2 |
-| [#4737 [Android] Native header reserves the status-bar inset twice: container = inset + toolbar (which already includes it)](https://github.com/software-mansion/react-native-screens/issues/4737) | 3 |
-| [#4730 [Android] Tabs: no way to render a tab item's image icon untinted (whole-bar itemIconTintList)](https://github.com/software-mansion/react-native-screens/issues/4730) | 3 |
-| [#4726 [iOS] Tabs' overrideScrollViewContentInsetAdjustmentBehavior reaches into formSheet/modal screens, so content shifts by the header height depending on mount timing](https://github.com/software-mansion/react-native-screens/issues/4726) | 0 |
-| [#4722 [Android][Fabric] Crash "Scrapped or attached views may not be recycled" when a screen with a scrolling RecyclerView (react-native-pager-view / top tabs) is popped](https://github.com/software-mansion/react-native-screens/issues/4722) | 1 |
-| [#4720 Android: hardware Back is silently dropped after a screen with a focused TextInput is popped (IME stays bound to the removed view's InputConnection)](https://github.com/software-mansion/react-native-screens/issues/4720) | 2 |
-| [#4708 Experimental: SafeAreaView ignores pointerEvents prop on Android only.](https://github.com/software-mansion/react-native-screens/issues/4708) | 2 |
-| [#4664 [Android][NativeTabs] SafeAreaView reports a zero interface inset, so screen content is not inset by the tab bar](https://github.com/software-mansion/react-native-screens/issues/4664) | 5 |
-| [#4612 [Android] No autofill session is ever started for TextInputs on a pushed screen](https://github.com/software-mansion/react-native-screens/issues/4612) | 3 |
-| [#4605 [iOS 26] formSheet Liquid Glass flares on tap; sheetPresentationController.backgroundEffect is never set](https://github.com/software-mansion/react-native-screens/issues/4605) | 3 |
+| [#5460 [Android] Header search bar stops working after headerSearchBarOptions is removed and set again](https://github.com/software-mansion/react-native-screens/issues/5460) | 2 |
+| [#5442 [iOS] ScreenContainer restores the first responder after the transition, overriding focus set from JS](https://github.com/software-mansion/react-native-screens/issues/5442) | 0 |
+| [#5408 [iOS 27.1, iPhone Duo] A `formSheet` can't be dragged down from its `ScrollView` when Fabric hands it a recycled scroll view that a tab's `UINavigationController` still observes](https://github.com/software-mansion/react-native-screens/issues/5408) | 0 |
+| [#5406 [Android] Experimental SafeAreaView cancels a draw on every insets dispatch, even when nothing changed](https://github.com/software-mansion/react-native-screens/issues/5406) | 0 |
+| [#5404 [iOS 26] Hiding an inline bottom accessory shows its regular content while it animates out](https://github.com/software-mansion/react-native-screens/issues/5404) | 0 |
+| [#5385 [Android][Tabs + Stack] A native-stack screen inside a bottom tab sometimes keeps a full-window size, so its content runs under the tab bar](https://github.com/software-mansion/react-native-screens/issues/5385) | 2 |
+| [#5382 iOS: header direction 'ltr' ignored when the app language is RTL](https://github.com/software-mansion/react-native-screens/issues/5382) | 2 |
+| [#5356 [iOS 27, iPhone Duo][Tabs] Tab bar missing after a JS reload (RCTHost reload / Updates.reloadAsync) until the posture changes](https://github.com/software-mansion/react-native-screens/issues/5356) | 1 |
+| [#5353 [iOS 27.1, iPhone Duo][Tabs] Tabs nested in a native stack: a tab's header items don't share the vertical bar with the tab bar, so they pile up under it instead of overflowing](https://github.com/software-mansion/react-native-screens/issues/5353) | 2 |
+| [#5342 [iOS][Fabric] A recycled native stack with two or more modals dismisses them bottom-up and leaves the bottom one on screen (black screen)](https://github.com/software-mansion/react-native-screens/issues/5342) | 0 |
+| [#5340 [iOS][Stack v5] Replacing the root screen crashes with "Attempt to pop last screen from the stack"](https://github.com/software-mansion/react-native-screens/issues/5340) | 0 |
+| [#5331 Contained modals can't be scoped to a stack inside a split column](https://github.com/software-mansion/react-native-screens/issues/5331) | 3 |
+| [#5317 [iOS] FullWindowOverlay moves the VoiceOver cursor into itself every time it mounts](https://github.com/software-mansion/react-native-screens/issues/5317) | 0 |
+| [#5315 Android header search bar icon does not update its color when switching themes](https://github.com/software-mansion/react-native-screens/issues/5315) | 0 |
+| [#5309 [Android] Experimental SafeAreaView mounted after its tab attached never gets the status bar inset](https://github.com/software-mansion/react-native-screens/issues/5309) | 0 |
